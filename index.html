@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Living Room Lookbook · The Steward 404</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<style>
+  :root{
+    --cream:#F0EEE6; --ink:#21201C; --muted:#6B675E; --line:#DDD8CC;
+    --clay:#D97757; --card:#FBFAF6; --oat:#D8CDB8; --greige:#B7AE9D;
+    --walnut:#6E4F38; --floor:#C9C2B4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2;letter-spacing:-.01em}
+  a{color:var(--clay)}
+  header{padding:54px 0 30px;border-bottom:1px solid var(--line)}
+  .kicker{text-transform:uppercase;letter-spacing:.16em;font-size:12px;color:var(--clay);font-weight:600;margin-bottom:14px}
+  header h1{font-size:38px;margin:0 0 12px}
+  header p{font-size:17px;color:var(--muted);margin:0;max-width:60ch}
+  .note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--clay);
+    border-radius:8px;padding:14px 18px;margin:22px 0;font-size:14.5px;color:#44413a}
+  section{padding:38px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:25px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 22px}
+  /* palette */
+  .pal{display:flex;flex-wrap:wrap;gap:14px}
+  .sw{flex:1 1 120px;min-width:120px}
+  .chip{height:74px;border-radius:10px;border:1px solid rgba(0,0,0,.08)}
+  .sw b{display:block;font-size:13.5px;margin-top:8px}
+  .sw span{display:block;font-size:12.5px;color:var(--muted)}
+  /* floor plan */
+  .plan{width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:13px;color:#44413a}
+  .legend span{display:inline-flex;align-items:center;gap:7px}
+  .dot{width:13px;height:13px;border-radius:3px;display:inline-block;border:1px solid rgba(0,0,0,.12)}
+  /* product cards */
+  .pieces{display:flex;flex-direction:column;gap:30px}
+  .piece{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .piece .head{padding:18px 20px 0}
+  .piece .num{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--clay);text-transform:uppercase}
+  .piece .head h3{font-size:20px;margin:6px 0 4px}
+  .piece .head .spec{font-size:13.5px;color:var(--muted)}
+  .opt{display:flex;gap:16px;padding:16px 20px;align-items:flex-start;border-top:1px solid var(--line)}
+  .opt:first-of-type{border-top:1px solid var(--line)}
+  .opt img{width:150px;height:120px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;flex:none}
+  .opt .body{flex:1;min-width:0}
+  .tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    padding:3px 8px;border-radius:20px;margin-bottom:7px}
+  .tag.pick{background:#E7F0E5;color:#3f6b34}
+  .tag.alt{background:#EFEAE0;color:#7a6f59}
+  .opt h4{font-size:16px;margin:0 0 3px}
+  .opt h4 a{text-decoration:none}
+  .opt .price{font-weight:700;font-size:15px}
+  .opt .meta{font-size:13px;color:var(--muted);margin:4px 0 7px}
+  .opt .why{font-size:13.5px;margin:0}
+  .opt .flag{font-size:12.5px;color:#9a5a3a;margin:7px 0 0}
+  /* budget */
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  td.r,th.r{text-align:right;white-space:nowrap}
+  tr.tot td{font-weight:700;border-top:2px solid var(--ink);border-bottom:none}
+  ol.next{padding-left:20px;margin:0}
+  ol.next li{margin:0 0 10px;font-size:15px}
+  .decide{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}
+  .decide h3{font-size:16px;margin:0 0 8px}
+  .decide p{font-size:14px;margin:0 0 6px;color:#44413a}
+  footer{padding:34px 0 60px;color:var(--muted);font-size:13px}
+  @media(max-width:540px){
+    header h1{font-size:30px}
+    .opt img{width:100px;height:90px}
+    .opt{flex-direction:row}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Living Room · First Pass</div>
+  <h1>The Steward, Unit 404</h1>
+  <p>A warm-transitional-modern direction built around your decided couch (Room &amp; Board André 89", Oatmeal) and floating layout. Real products, real prices, sized to your measured room. Something to react to — not a final answer.</p>
+</header>
+
+<div class="note">
+  <b>What this is:</b> the systematic 80% — palette, a to-scale layout, and four product picks with links. What it isn't: a photo-real render of furniture dropped into your actual room (that needs an image tool I don't have here, and is part of what a Havenly designer's fee buys). Look at this and see how confident you feel — that tells you whether the $150 is worth it.
+</div>
+
+<!-- PALETTE -->
+<section id="palette">
+  <h2>The palette</h2>
+  <p class="sub">Tuned to what your photos actually show — a <b>cool-greige oak floor</b>, not the warm oak we first assumed. So the woods lean mid-tone/walnut, not orange honey oak, and the textiles stay warm to balance the cool floor.</p>
+  <div class="pal">
+    <div class="sw"><div class="chip" style="background:#C9C2B4"></div><b>Floor (given)</b><span>cool greige oak LVP</span></div>
+    <div class="sw"><div class="chip" style="background:#EEEAE0"></div><b>Walls (given)</b><span>warm white</span></div>
+    <div class="sw"><div class="chip" style="background:#D8CDB8"></div><b>Couch — Oatmeal</b><span>the anchor tone</span></div>
+    <div class="sw"><div class="chip" style="background:#B7AE9D"></div><b>Rug / textiles</b><span>warm greige</span></div>
+    <div class="sw"><div class="chip" style="background:#6E4F38"></div><b>Wood pieces</b><span>mid-walnut</span></div>
+    <div class="sw"><div class="chip" style="background:#8C6A4E"></div><b>Couch legs</b><span>mocha maple</span></div>
+  </div>
+</section>
+
+<!-- LAYOUT -->
+<section id="layout">
+  <h2>The layout</h2>
+  <p class="sub">Your room, 189"&times;216" (15.75&times;18 ft), drawn to scale. The couch <b>floats</b> ~12 ft south of the TV wall, which is what creates the need for the console behind it and the rug under it. North is the TV wall (top).</p>
+  <svg class="plan" viewBox="0 0 600 520" role="img" aria-label="Scaled floor plan">
+    <!-- room -->
+    <rect x="60" y="40" width="480" height="440" fill="#FBFAF6" stroke="#C9BFA8" stroke-width="2"/>
+    <!-- floor label -->
+    <text x="300" y="30" text-anchor="middle" font-size="12" fill="#6B675E" font-family="Inter,sans-serif">N — TV wall</text>
+    <text x="300" y="500" text-anchor="middle" font-size="12" fill="#6B675E" font-family="Inter,sans-serif">S — entry side</text>
+    <text x="44" y="265" text-anchor="middle" font-size="12" fill="#6B675E" font-family="Inter,sans-serif" transform="rotate(-90 44 265)">W — windows</text>
+    <!-- windows on west wall -->
+    <rect x="56" y="120" width="8" height="200" fill="#BBD3DE" stroke="#9DBCC9"/>
+    <!-- entry on east, south end -->
+    <rect x="536" y="360" width="8" height="80" fill="#E8DFD0" stroke="#C9BFA8"/>
+    <text x="512" y="404" text-anchor="end" font-size="10" fill="#9a8f78" font-family="Inter,sans-serif">entry</text>
+    <!-- media console (north wall) -->
+    <rect x="210" y="48" width="180" height="34" rx="4" fill="#6E4F38"/>
+    <rect x="270" y="34" width="60" height="14" rx="2" fill="#21201C"/>
+    <text x="300" y="70" text-anchor="middle" font-size="11" fill="#fff" font-family="Inter,sans-serif">media console + TV</text>
+    <!-- rug -->
+    <rect x="180" y="150" width="240" height="230" rx="6" fill="#C7BCA6" stroke="#B0A48C" stroke-dasharray="5 4"/>
+    <text x="300" y="170" text-anchor="middle" font-size="10" fill="#7a6f59" font-family="Inter,sans-serif">rug 9&#39;&times;12&#39;</text>
+    <!-- coffee table -->
+    <rect x="262" y="220" width="76" height="46" rx="5" fill="#8C6A4E"/>
+    <text x="300" y="247" text-anchor="middle" font-size="9" fill="#fff" font-family="Inter,sans-serif">coffee</text>
+    <!-- couch (floating) -->
+    <rect x="200" y="300" width="200" height="56" rx="9" fill="#D8CDB8" stroke="#B7AE9D" stroke-width="2"/>
+    <text x="300" y="333" text-anchor="middle" font-size="11" fill="#5a5346" font-family="Inter,sans-serif">André 89" (floats)</text>
+    <!-- sofa-back console -->
+    <rect x="205" y="366" width="190" height="22" rx="3" fill="#6E4F38"/>
+    <text x="300" y="381" text-anchor="middle" font-size="10" fill="#fff" font-family="Inter,sans-serif">sofa-back console</text>
+    <!-- walkway arrow -->
+    <text x="300" y="430" text-anchor="middle" font-size="10" fill="#9a8f78" font-family="Inter,sans-serif">~6 ft walkway → entry</text>
+    <!-- bookshelf east wall -->
+    <rect x="506" y="120" width="30" height="90" rx="3" fill="#6E4F38"/>
+    <text x="521" y="168" text-anchor="middle" font-size="9" fill="#fff" font-family="Inter,sans-serif" transform="rotate(90 521 168)">bookshelf</text>
+  </svg>
+  <div class="legend">
+    <span><i class="dot" style="background:#D8CDB8"></i>Couch (decided)</span>
+    <span><i class="dot" style="background:#6E4F38"></i>Wood storage pieces</span>
+    <span><i class="dot" style="background:#C7BCA6"></i>Rug</span>
+    <span><i class="dot" style="background:#BBD3DE"></i>Windows</span>
+  </div>
+</section>
+
+<!-- PIECES -->
+<section id="pieces">
+  <h2>The four pieces</h2>
+  <p class="sub">One primary pick per slot, plus a backup. All links live, prices current as of build. Picks coordinate to the Oatmeal couch and lean warm-mid-walnut to sit well over the cool floor.</p>
+
+  <div class="pieces">
+
+    <!-- MEDIA CONSOLE -->
+    <div class="piece">
+      <div class="head">
+        <div class="num">01 · Media console</div>
+        <h3>Holds the 55" TV on top + closed storage</h3>
+        <div class="spec">Target 66–78"W · ~17"D · 24–28"H · mostly closed storage for cables/gear</div>
+      </div>
+      <div class="opt">
+        <img src="img/media-norre.jpg" alt="West Elm Norre Media Console">
+        <div class="body">
+          <span class="tag pick">Primary pick</span>
+          <h4><a href="https://www.westelm.com/products/norre-media-console-h6983/" target="_blank" rel="noopener">Norre Media Console 68" — West Elm</a></h4>
+          <div class="price">$799</div>
+          <div class="meta">68"W &times; 17.7"D &times; 26.8"H · European oak veneer, FSC-certified · 4 doors, 2 adjustable shelves</div>
+          <p class="why">Hits every dimension dead-on and sits right at budget. Clean Danish recessed-frame lines, fully concealed storage for cables + the DJI/Insta360 gear. Choose the <b>Blackened Oak</b> finish — it reads as the warmer contrast against your cool greige floor.</p>
+          <p class="flag">Note: storage is 100% behind doors (no open shelf) — arguably better for hiding clutter, but flagging it.</p>
+        </div>
+      </div>
+      <div class="opt">
+        <img src="img/media-felix.jpg" alt="Article Felix Media Unit">
+        <div class="body">
+          <span class="tag alt">Backup</span>
+          <h4><a href="https://www.article.com/product/24795/felix-72-media-unit-walnut" target="_blank" rel="noopener">Felix 72" Media Unit, Walnut — Article</a></h4>
+          <div class="price">$1,099</div>
+          <div class="meta">72"W &times; 18.25"D &times; 25"H · solid + veneered real walnut, brushed-brass handles, steel sled · soft-close</div>
+          <p class="why">True warm walnut with brass detail — the most "10-year heirloom" of the set. ~$200 over budget, but the finish and build quality are a real step up.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOOKSHELF -->
+    <div class="piece">
+      <div class="head">
+        <div class="num">02 · Bookshelf</div>
+        <h3>~6 ft, freestanding, 40–80 books + light display</h3>
+        <div class="spec">Target ~32–40"W · ~6 ft tall · stable, one anti-tip anchor (rental)</div>
+      </div>
+      <div class="opt">
+        <img src="img/shelf-midcentury.jpg" alt="West Elm Mid-Century Bookshelf">
+        <div class="body">
+          <span class="tag pick">Primary pick</span>
+          <h4><a href="https://www.westelm.com/products/mid-century-38-bookshelf-acorn-h5336/" target="_blank" rel="noopener">Mid-Century Bookshelf 38", Acorn — West Elm</a></h4>
+          <div class="price">$599</div>
+          <div class="meta">38"W &times; 14"D &times; 72"H · FSC solid wood + veneer, warm Acorn finish · 5 shelves, includes anti-tip anchor</div>
+          <p class="why">On-spec and on-budget — the only pick that's both. Warm Acorn tone reads against the cool floor, tapered mid-century legs match the couch's vibe, and it ships with the single wall anchor a rental allows.</p>
+        </div>
+      </div>
+      <div class="opt">
+        <img src="img/shelf-krossa.jpg" alt="Article Krossa Shelving Unit">
+        <div class="body">
+          <span class="tag alt">Backup</span>
+          <h4><a href="https://www.article.com/product/29692/krossa-32-5-shelving-unit-tall-walnut" target="_blank" rel="noopener">Krossa 32.5" Shelving, Tall, Walnut — Article</a></h4>
+          <div class="price">$799</div>
+          <div class="meta">32.5"W &times; 15.75"D &times; 72"H · solid wood + real walnut veneer, matte natural stain</div>
+          <p class="why">Genuine walnut and a more planted, narrower footprint if the 38" reads too wide. ~$200 over budget. (A version with closed cabinet storage at the base exists at the same price if you want to weight it down.)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOFA-BACK CONSOLE -->
+    <div class="piece">
+      <div class="head">
+        <div class="num">03 · Sofa-back console</div>
+        <h3>Finishes the floating couch + entry-zone storage</h3>
+        <div class="spec">Ideal: 80–88"L · 30–32"H · ≤16"D · with storage — see the note below</div>
+      </div>
+      <div class="opt">
+        <img src="img/console-midcentury.jpg" alt="West Elm Mid-Century Console">
+        <div class="body">
+          <span class="tag pick">Primary pick</span>
+          <h4><a href="https://www.westelm.com/products/mid-century-console-h1480/" target="_blank" rel="noopener">Mid-Century Console 60", Acorn — West Elm</a></h4>
+          <div class="price">$799</div>
+          <div class="meta">60"W &times; 14"D &times; 32"H · warm Acorn finish, brass pulls · 2 soft-close drawers + open lower shelf</div>
+          <p class="why">Nails the hard stuff — 14" depth, 32" height (lines up with the couch back), real storage, matches the bookshelf finish for a deliberate set. Trade-off: 60" leaves ~29" of couch unbacked.</p>
+        </div>
+      </div>
+      <div class="opt">
+        <img src="img/console-bridge.jpg" alt="West Elm Bridge Console">
+        <div class="body">
+          <span class="tag alt">Backup</span>
+          <h4><a href="https://www.westelm.com/products/bridge-console-62-h6810/" target="_blank" rel="noopener">Bridge Console 80" — West Elm</a></h4>
+          <div class="price">$699</div>
+          <div class="meta">80"W &times; 15"D &times; 24"H · ash veneer, warm grey-brown finish · woven sling shelf (soft items only)</div>
+          <p class="why">The one in-budget piece that matches the couch's 80" length. Trade-off: only 24" tall (sits below the couch back) and storage is a fabric sling — fine for blankets, not for games/clutter.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RUG -->
+    <div class="piece">
+      <div class="head">
+        <div class="num">04 · Rug</div>
+        <h3>Anchors the float — couch front feet sit on it</h3>
+        <div class="spec">9'&times;12' · warm-neutral · low pile wool/wool-blend (gentle underfoot)</div>
+      </div>
+      <div class="opt">
+        <img src="img/rug-malta.jpg" alt="Rugs USA Malta Wool Rug">
+        <div class="body">
+          <span class="tag pick">Primary pick</span>
+          <h4><a href="https://www.rugsusa.com/products/malta-handwoven-wool-rug-natural-runner" target="_blank" rel="noopener">Malta Handwoven Wool, Natural — Rugs USA</a></h4>
+          <div class="price">$228 <span style="font-weight:400;color:#6B675E;font-size:13px">(9'&times;12')</span></div>
+          <div class="meta">92% wool / cotton blend · low 0.25" pile · warm oat with a subtle herringbone</div>
+          <p class="why">Soft low-pile wool flatweave — gentle on the toe, warm-neutral under the Oatmeal couch, subtle texture so it isn't flat. Well under budget, which leaves room to spend up on the console.</p>
+        </div>
+      </div>
+      <div class="opt">
+        <img src="img/rug-jones.jpg" alt="Magnolia Home Jones Wool Rug">
+        <div class="body">
+          <span class="tag alt">Backup</span>
+          <h4><a href="https://www.luluandgeorgia.com/products/jones-hand-tufted-wool-rug-by-magnolia-home-by-joanna-gaines-x-loloi" target="_blank" rel="noopener">Jones Hand-Tufted Wool, Oatmeal — Magnolia/Loloi</a></h4>
+          <div class="price">$958 <span style="font-weight:400;color:#6B675E;font-size:13px">(9'3"&times;13')</span></div>
+          <div class="meta">100% wool, hand-tufted · low 3/8" pile · literal "Oatmeal" with a soft organic lattice</div>
+          <p class="why">A plusher, higher-end wool in a literal Oatmeal that ties straight to the couch. Trade-offs: ~$958, and the nearest size is 9'3"&times;13" (slightly bigger than 9&times;12 — measure the float zone).</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DECISION -->
+<section id="decide">
+  <h2>The one decision in here</h2>
+  <p class="sub">The sofa-back console forces a trade-off — an 80"+ console that's also 30–32" tall, ≤16" deep, with real storage, at $500–700 simply doesn't exist (verified across Article, West Elm, CB2, Crate, Pottery Barn, McGee). You pick which constraint to relax:</p>
+  <div class="decide">
+    <h3>Option A — match the height &amp; storage (Mid-Century 60")</h3>
+    <p>Lines up with the couch back, real drawers + shelf, matches the bookshelf. Costs you ~29" of length behind an 89" couch.</p>
+  </div>
+  <div class="decide">
+    <h3>Option B — match the length (Bridge 80")</h3>
+    <p>Spans the full couch width. Costs you height (24", sits low) and real storage (fabric sling only).</p>
+  </div>
+  <div class="decide">
+    <h3>Option C — spend up (~$1,300)</h3>
+    <p>A Crate &amp; Barrel Terra 72" or a Pottery Barn 80" hits length + height + depth + storage together. I can pull verified specs if you want a stretch tier. This is the one slot where the budget genuinely fights the spec.</p>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section id="budget">
+  <h2>Budget</h2>
+  <p class="sub">Primary picks. The couch is tracked separately (decided).</p>
+  <table>
+    <tr><th>Piece</th><th>Pick</th><th class="r">Price</th></tr>
+    <tr><td>Couch</td><td>R&amp;B André 89", Oatmeal</td><td class="r">~$2,750 *</td></tr>
+    <tr><td>Media console</td><td>WE Norre 68"</td><td class="r">$799</td></tr>
+    <tr><td>Bookshelf</td><td>WE Mid-Century 38"</td><td class="r">$599</td></tr>
+    <tr><td>Sofa-back console</td><td>WE Mid-Century 60"</td><td class="r">$799</td></tr>
+    <tr><td>Rug</td><td>Rugs USA Malta 9&times;12</td><td class="r">$228</td></tr>
+    <tr class="tot"><td>Storage + rug</td><td>(the Havenly-scope four)</td><td class="r">$2,425</td></tr>
+    <tr class="tot"><td>All-in</td><td>incl. couch</td><td class="r">~$5,175</td></tr>
+  </table>
+  <p class="sub" style="margin-top:14px">* couch tracked separately. The four pieces land at <b>$2,425</b> — just over the original $2K storage line, mostly because the rug came in cheap ($228) and freed room. Swapping the sofa-back console to Option C (~$1,300) pushes the four to ~$2,925.</p>
+</section>
+
+<!-- NEXT -->
+<section id="next">
+  <h2>Next steps</h2>
+  <ol class="next">
+    <li><b>React to these picks.</b> Tell me which land and which feel off — that reaction is the real test of whether you need Havenly's eye or can run with this.</li>
+    <li><b>Decide the sofa-back console trade-off</b> (Option A, B, or C above).</li>
+    <li><b>Confirm the couch fabric</b> — "Total" chenille / Oatmeal + mocha maple legs is the recommendation on file. Locking it sets the palette everything else keys to.</li>
+    <li><b>Call Room &amp; Board on delivery path</b> (door width, hallway turn, elevator) before ordering the André.</li>
+  </ol>
+</section>
+
+<footer>
+  Built by Claude · first pass, Jun 18, 2026 · private link, not indexed. Prices and stock current as of build — verify at checkout.
+</footer>
+
+</div>
+</body>
+</html>
